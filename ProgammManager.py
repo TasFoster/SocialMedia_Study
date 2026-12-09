@@ -42,6 +42,9 @@ class ProgrammManager:
                 print("◘" * 20)
                 break
 
+    def Remove(self, name):
+        pass
+
 
 if __name__ == "__main__":
 
