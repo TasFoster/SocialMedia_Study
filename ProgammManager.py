@@ -42,6 +42,9 @@ class ProgrammManager:
                 print("◘" * 20)
                 break
 
+    def get_count(self):
+        return len(self.list_profile)
+
     def Remove(self, login):
         self.list_profile = list(filter(lambda x: x._login != login,self.list_profile))
 
