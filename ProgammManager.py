@@ -43,7 +43,7 @@ class ProgrammManager:
                 break
 
     def get_count(self):
-        pass
+        return len(self.list_profile)
 
 
 if __name__ == "__main__":
