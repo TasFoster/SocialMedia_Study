@@ -24,5 +24,3 @@ if __name__ == "__main__":
 
     print(d)
     print(f)
-    print(d)
-    print(f)
