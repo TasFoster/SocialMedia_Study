@@ -42,8 +42,8 @@ class ProgrammManager:
                 print("◘" * 20)
                 break
 
-    def Remove(self, name):
-        pass
+    def Remove(self, login):
+        self.list_profile = list(filter(lambda x: x._login != login,self.list_profile))
 
 
 if __name__ == "__main__":
@@ -51,11 +51,10 @@ if __name__ == "__main__":
     p = ProgrammManager("admin")
 
     p.Add()
-    p.Add()
-    p.Add()
-    p.Add()
-    p.Add()
-    p.Add()
 
+    p.Show_profils()
+
+    p.Remove("111")
+    
     p.Show_profils()
     
